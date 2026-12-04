@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 — Chengyu Xie</title>
+  <meta name="description" content="关于 Chengyu Xie。">
+  <link rel="icon" href="../assets/img/avatar.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,600&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css?v=2">
+  <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");</script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="nav-logo" href="index.html">Chengyu <em>Xie</em></a>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="index.html">首页</a>
+          <a href="publications.html">论文</a>
+            <a href="about.html" class="active">关于</a>
+        </nav>
+        <a class="lang-toggle" href="../about.html">EN</a>
+        <button class="theme-toggle" aria-label="切换主题">
+          <span class="moon">☾</span><span class="sun">☀</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="page-hero">
+      <span class="hero-badge">硕士研究生 · IMAG 实验室 · 南京理工大学</span>
+      <h1>关于我</h1>
+    </section>
+
+    <section id="bio">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2 class="section-title">个人简介</h2>
+      </div>
+      <div class="about-grid" style="align-items:start;">
+        <div class="about-text">
+          <p>
+            我是<strong>南京理工大学</strong>的硕士研究生，在<strong>IMAG 实验室</strong>从事研究工作。
+          </p>
+          <p>
+            我的研究通过<strong>神经元层面</strong>的机制分析，考察基础模型中的<strong>潜在知识</strong>。
+            我的工作通过激活分析（如 SCAR 分数）定位安全相关神经元——包括跨语言共享的
+            <strong>安全内核</strong>（safety kernel）——并通过激活抑制与迁移干预验证其因果作用。
+          </p>
+          <p>
+            在此基础上，我研究<strong>面向神经元的对齐方法</strong>：对紧凑神经元子集进行定向微调或约束
+            （SS-Neuron 定向训练、SK-Masked LoRA），在保持通用能力的同时实现安全的跨语言迁移。
+            多模态方面，我的扩散模型研究始于本科阶段，发展为一作论文 JCDM（ICASSP 2026）——以目标姿态、
+            多视角参考图为显式条件的可控联合扩散生成模型——并延伸至「规划—执行—反思」图像编辑智能体
+            （IMAGAgent）的研究。
+          </p>
+        </div>
+        <div>
+          <h3 class="section-title" style="font-size:1.15rem; margin-bottom:18px;">教育与经历</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <time>2025 — 至今</time>
+              <div>
+                <h3>硕士研究生</h3>
+                <p>南京理工大学 · IMAG 实验室</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <time>2021 — 2025</time>
+              <div>
+                <h3>本科 · 南京理工大学</h3>
+                <p>本科阶段研究扩散模型；一作完成 JCDM（ICASSP 2026 接收）。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertise">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2 class="section-title">专业领域</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time>2026 — 至今</time>
+          <div>
+            <h3>潜在知识</h3>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <time>2025 — 至今</time>
+          <div>
+            <h3>扩散模型</h3>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <time>2025 — 至今</time>
+          <div>
+            <h3>计算机视觉</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2 class="section-title">联系方式</h2>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-item" href="mailto:dusanyule@gmail.com">
+          <span class="ci-icon">✉️</span>
+          <div><b>邮箱</b></div>
+        </a>
+        <a class="contact-item" href="https://github.com/DusanYule1" target="_blank" rel="noopener">
+          <span class="ci-icon">🐙</span>
+          <div><b>GitHub</b></div>
+        </a>
+        <a class="contact-item" href="https://scholar.google.com/citations?user=t3Io-i4AAAAJ&hl=zh-CN" target="_blank" rel="noopener">
+          <span class="ci-icon">🎓</span>
+          <div><b>Google Scholar</b></div>
+        </a>
+        <a class="contact-item" href="https://imag-njust.net/" target="_blank" rel="noopener">
+          <span class="ci-icon">🔗</span>
+          <div><b>IMAG 实验室</b></div>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="foot-links">
+        <a href="publications.html">论文</a>
+        <a href="about.html">关于</a>
+        <a href="mailto:dusanyule@gmail.com">邮箱</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js?v=2"></script>
+</body>
+</html>

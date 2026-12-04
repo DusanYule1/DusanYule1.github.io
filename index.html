@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chengyu Xie — M.S. Student · NJUST</title>
+  <meta name="description" content="Chengyu Xie is a master's student at the IMAG Lab, Nanjing University of Science and Technology, studying latent knowledge in large foundation models.">
+  <link rel="icon" href="assets/img/avatar.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=2">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="nav-logo" href="index.html">Chengyu <em>Xie</em></a>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="publications.html">Publications</a>
+            <a href="about.html">About</a>
+        </nav>
+        <a class="lang-toggle" href="zh/index.html">中文</a>
+        <button class="theme-toggle" aria-label="Toggle theme">
+          <span class="moon">☾</span><span class="sun">☀</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-badge"><span class="dot"></span> M.S. Student · IMAG Lab · NJUST</span>
+          <h1>Chengyu <em>Xie</em></h1>
+          <p class="hero-tagline">
+            I probe the <strong>latent knowledge</strong> inside foundation models:
+            the neurons behind cross-lingual safety, and the priors behind
+            multi-view generation and image-editing agents.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="publications.html">Publications</a>
+            <a class="btn" href="https://scholar.google.com/citations?user=t3Io-i4AAAAJ&hl=zh-CN" target="_blank" rel="noopener">Scholar</a>
+            <a class="btn" href="https://github.com/DusanYule1" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="mailto:dusanyule@gmail.com">Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 About -->
+    <section id="about">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2 class="section-title">About</h2>
+        <a class="section-link" href="about.html">Full bio →</a>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am a master's student in the <strong>IMAG Lab</strong> at
+            <strong>Nanjing University of Science and Technology</strong> (NJUST).
+          </p>
+          <p>
+            My research focuses on the <strong>latent knowledge</strong> inside foundation models,
+            studied through the internal modules of large models and their generative agents.
+          </p>
+        </div>
+        <div>
+          <h3 class="section-title" style="font-size:1.15rem; margin-bottom:18px;">News</h3>
+          <div class="news-list">
+            <div class="news-item"><time>Nov 30, 2026</time>First-author paper <b>Safety Kernel</b> is accepted to <b>AAAI 2027</b> (notification on Nov 30, 2026).<span class="tag-new">NEW</span></div>
+            <div class="news-item"><time>Apr 30, 2026</time><b>Who Transfers Safety?</b> is accepted to <b>ICML 2026</b> (contributed work).</div>
+            <div class="news-item"><time>Jan 16, 2026</time>My <b>first paper</b>, first-authored <b>JCDM</b>, is accepted to <b>ICASSP 2026</b>.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Research Interests -->
+    <section id="interests">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Research Interests</h2>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <span class="card-icon">🧠</span>
+          <h3>Neuron-level Analysis</h3>
+          <p>Locating safety-related neurons in LLMs — including a cross-lingually shared safety kernel — and validating their causal role through activation interventions.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">🛡️</span>
+          <h3>Cross-Lingual Safety Alignment</h3>
+          <p>Transferring safety across languages by fine-tuning small neuron subsets (SS-Neuron targeted training, SK-Masked LoRA), improving low-resource-language safety while preserving general ability.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">🎨</span>
+          <h3>Controllable Diffusion Image Generation</h3>
+          <p>Condition-controllable diffusion generation (JCDM, ICASSP 2026): explicit conditions — target pose and multi-view references — steer the denoising process via joint conditional injection, aligning identity, color and texture across poses.</p>
+        </div>
+        <div class="card">
+          <span class="card-icon">🤖</span>
+          <h3>Multimodal Agents</h3>
+          <p>IMAGAgent: a plan–execute–reflect agent that orchestrates tool chains for multi-turn image editing with constraint-aware planning and reflective correction.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Publications -->
+    <section id="publications">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Publications</h2>
+        <a class="section-link" href="publications.html">All papers →</a>
+      </div>
+      <div class="pub-year"><h2>2027</h2></div>
+
+      <article class="pub">
+        <div class="pub-info">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2610.24614" target="_blank" rel="noopener">Safety Kernel: Mechanistic Alignment for Cross-Lingual Defense in LLMs</a></h3>
+          <p class="pub-authors"><span class="me">Chengyu Xie</span>, Fei Shen, Shuyi Miao, Yue Feng, Jian Yu, Pengyang Shao, Yijun Tian, Xiaoyu Du</p>
+          <p class="pub-venue"><span class="tag">AAAI 2027</span><span class="tag alt">First Author</span><span class="note">Accepted · Nov 30, 2026</span></p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/pdf/2610.24614" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/abs/2610.24614" target="_blank" rel="noopener">arXiv</a>
+        </div>
+      </article>
+
+      <div class="pub-year"><h2>2026</h2></div>
+
+      <article class="pub">
+        <div class="pub-info">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2602.01283" target="_blank" rel="noopener">Who Transfers Safety? Identifying and Targeting Cross-Lingual Shared Safety Neurons</a></h3>
+          <p class="pub-authors">Xianhui Zhang, <span class="me">Chengyu Xie</span>, Linxia Zhu, Yonghui Yang, Weixiang Zhao, Zifeng Cheng, Cong Wang, Fei Shen, Tat-Seng Chua</p>
+          <p class="pub-venue"><span class="tag">ICML 2026</span><span class="note">Accepted · Apr 30, 2026</span></p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/pdf/2602.01283" target="_blank" rel="noopener">PDF</a>
+          <a href="https://github.com/1518630367/SS-Neuron-Expansion" target="_blank" rel="noopener">Code</a>
+          <a href="https://arxiv.org/abs/2602.01283" target="_blank" rel="noopener">arXiv</a>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-info">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2511.15092" target="_blank" rel="noopener">Jointly Conditioned Diffusion Model for Multi-View Pose-Guided Person Image Synthesis</a></h3>
+          <p class="pub-authors"><span class="me">Chengyu Xie</span>, Zhi Gong, Junchi Ren, Linkun Yu, Si Shen, Fei Shen, Xiaoyu Du</p>
+          <p class="pub-venue"><span class="tag">ICASSP 2026</span><span class="tag alt">First Author</span><span class="note">Accepted · Jan 16, 2026</span></p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/pdf/2511.15092" target="_blank" rel="noopener">PDF</a>
+          <a href="https://arxiv.org/abs/2511.15092" target="_blank" rel="noopener">arXiv</a>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-info">
+          <h3 class="pub-title"><a href="https://arxiv.org/abs/2603.29602" target="_blank" rel="noopener">IMAGAgent: Orchestrating Multi-Turn Image Editing via Constraint-Aware Planning and Reflection</a></h3>
+          <p class="pub-authors">Fei Shen, <span class="me">Chengyu Xie</span>, Lihong Wang, Zhanyi Zhang, Xin Jiang, Xiaoyu Du, Jinhui Tang, Tat-Seng Chua</p>
+          <p class="pub-venue"><span class="tag">arXiv Preprint</span><span class="note">2603.29602 · Feb 2026</span></p>
+        </div>
+        <div class="pub-links">
+          <a href="https://arxiv.org/pdf/2603.29602" target="_blank" rel="noopener">PDF</a>
+          <a href="https://github.com/hackermmzz/IMAGAgent" target="_blank" rel="noopener">Code</a>
+          <a href="https://arxiv.org/abs/2603.29602" target="_blank" rel="noopener">arXiv</a>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="foot-links">
+        <a href="publications.html">Publications</a>
+        <a href="about.html">About</a>
+        <a href="mailto:dusanyule@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js?v=2"></script>
+</body>
+</html>
