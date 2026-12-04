@@ -120,6 +120,8 @@ img { max-width: 100%; display: block; }
   font-size: 0.8rem !important;
   font-weight: 600 !important;
   letter-spacing: 0.04em;
+  white-space: nowrap;
+  line-height: 1.2;
 }
 .lang-toggle:hover {
   background: var(--accent-soft) !important;
@@ -591,8 +593,25 @@ section { padding: 56px 0; }
 }
 
 @media (max-width: 640px) {
-  .site-header .container { height: auto; padding: 12px 20px; flex-wrap: wrap; }
-  .nav-links { flex-wrap: wrap; }
+  /* two-row header: logo + CN + theme on row 1, links on row 2 */
+  .site-header .container {
+    height: auto;
+    padding: 10px 20px 6px;
+    flex-wrap: wrap;
+  }
+  .nav-right { display: contents; }
+  .nav-logo { order: -1; margin-right: auto; }
+  .lang-toggle { order: 0; margin-left: 12px; padding: 5px 12px !important; }
+  .theme-toggle { order: 0; margin-left: 8px; margin-top: 0; }
+  .nav-links {
+    order: 1;
+    flex-basis: 100%;
+    flex-wrap: nowrap;
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+  }
+  .nav-links a { padding: 7px 12px; font-size: 0.86rem; }
   .cards-grid { grid-template-columns: 1fr; }
   .pub { flex-direction: column; }
   .pub-links { flex-direction: row; flex-wrap: wrap; }
