@@ -47,10 +47,9 @@
           <p class="pub-venue">
             <span class="tag">AAAI 2027</span><span class="tag alt">一作</span><span class="note">接收 · 2026 年 11 月 30 日 · 预印本 2610.24614</span>
           </p>
+          
           <p style="font-size:0.88rem; color:var(--text-soft); margin-top:6px;">
-            在神经元层面分析跨语言安全行为，通过 SCAR 分数定位一组跨语言共享的安全相关神经元（安全内核，
-            safety kernel），并将 LoRA 微调约束在这些坐标上（SK-Masked LoRA）——在几乎不损伤通用能力的前提下，
-            显著降低多语言攻击成功率。
+            我们在神经元层面分析跨语言安全行为，找到一组跨语言共享的安全相关神经元，并命名为「安全内核」（safety kernel）。通过激活抑制与激活状态迁移干预，我们验证了安全内核对跨语言安全行为的因果作用；并进一步提出 SK-Masked LoRA，将 LoRA 适应约束在安全内核对应的 FFN 输出维度上。大量实验表明，SK-Masked LoRA 在仅干预极少量内部神经元坐标的前提下，显著降低多语言攻击成功率（包括未参与安全内核发现的语言），且对模型通用能力的影响总体有限。
           </p>
         </div>
         <div class="pub-links">
@@ -68,9 +67,9 @@
           <p class="pub-venue">
             <span class="tag">ICML 2026</span><span class="note">接收 · 2026 年 4 月 30 日</span>
           </p>
+          
           <p style="font-size:0.88rem; color:var(--text-soft); margin-top:6px;">
-            发现连接高资源与非高资源语言的跨语言共享安全神经元（SS-Neurons）：抑制或增强它们会引起多语言
-            安全的同步变化；仅微调这一小部分神经元即可超越现有方法，显著提升非高资源语言的安全性。
+            我们发现 LLM 中存在跨语言共享安全神经元（SS-Neurons）——一个规模极小却对多语言安全行为起联合调控作用的关键神经元子集。跨语言分析表明，SS-Neurons 是单语安全神经元中在高资源与非高资源语言间共享的子集，是把安全能力从高资源语言迁移到非高资源语言的桥梁。仅微调这一极小的神经元子集即可超越现有方法，在保持通用能力的同时显著提升非高资源语言的安全性。
           </p>
         </div>
         <div class="pub-links">
@@ -87,9 +86,9 @@
           <p class="pub-venue">
             <span class="tag">ICASSP 2026</span><span class="tag alt">一作</span><span class="note">接收 · 2026 年 1 月 16 日</span>
           </p>
+          
           <p style="font-size:0.88rem; color:var(--text-soft); margin-top:6px;">
-            JCDM 利用多视角先验：外观先验模块（APM）从不完整参考图推断整体身份先验，联合条件注入（JCI）
-            机制将多视角线索融入去噪主干；支持数量可变的参考视角，取得领先的保真度与跨视角一致性。
+            我们提出 JCDM——一种利用多视角先验的联合条件扩散框架。外观先验模块（APM）从不完整的参考图中推断整体身份保持先验，联合条件注入（JCI）机制融合多视角线索并将共享条件注入去噪主干，使生成结果在姿态间保持身份、颜色与纹理一致。JCDM 支持数量可变的参考视角，只需极少且有针对性的结构改动即可接入标准扩散主干。实验取得了领先的保真度与跨视角一致性。
           </p>
         </div>
         <div class="pub-links">
@@ -105,9 +104,9 @@
           <p class="pub-venue">
             <span class="tag">arXiv 预印本</span><span class="note">2603.29602 · cs.GR · 2026 年 2 月</span>
           </p>
+          
           <p style="font-size:0.88rem; color:var(--text-soft); margin-top:6px;">
-            面向多轮图像编辑的「规划—执行—反思」闭环智能体：约束感知规划将复杂指令分解为可执行子任务，
-            工具链编排模块自适应调度的异构操作模型，多专家协同的反思机制触发细粒度自我纠错。
+            我们提出 IMAGAgent——基于「规划—执行—反思」闭环机制的多轮图像编辑智能体框架，在统一流程中实现指令解析、工具调度与自适应修正的深度协同。约束感知规划模块将复杂指令分解为可执行子任务，工具链编排模块自适应调度覆盖图像检索、分割、检测与编辑的异构操作模型，多专家协作的反思机制触发细粒度自我纠错。在自建的 MTEditBench 与 MagicBrush 数据集上，IMAGAgent 在指令一致性、编辑精度与整体质量上显著优于现有方法。
           </p>
         </div>
         <div class="pub-links">

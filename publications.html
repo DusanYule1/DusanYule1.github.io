@@ -46,11 +46,9 @@
           <p class="pub-venue">
             <span class="tag">AAAI 2027</span><span class="tag alt">First Author</span><span class="note">Accepted · Nov 30, 2026 · preprint 2610.24614</span>
           </p>
+          
           <p style="font-size:0.88rem; color:var(--text-soft); margin-top:6px;">
-            Analyzes cross-lingual safety behavior at the neuron level, identifies a compact set of
-            cross-lingually shared safety-related neurons (the safety kernel) via SCAR scores, and
-            constrains LoRA adaptation to those coordinates (SK-Masked LoRA) — substantially reducing
-            cross-lingual attack success rates with limited changes to general ability.
+            We analyze cross-lingual safety behavior at the neuron level and identify a compact set of safety-related neurons shared across languages, termed the safety kernel (SK). We validate the SK’s functional relevance to cross-lingual safety behavior through activation suppression and activation-state transfer interventions, and introduce SK-Masked LoRA, which constrains LoRA adaptation to the FFN output dimensions corresponding to the SK. Extensive experiments demonstrate that SK-Masked LoRA substantially reduces attack success rates across multiple languages — including languages excluded from SK discovery — while intervening on only a small fraction of internal neuron coordinates and producing generally limited changes in general capabilities.
           </p>
         </div>
         <div class="pub-links">
@@ -68,11 +66,9 @@
           <p class="pub-venue">
             <span class="tag">ICML 2026</span><span class="note">Accepted · Apr 30, 2026</span>
           </p>
+          
           <p style="font-size:0.88rem; color:var(--text-soft); margin-top:6px;">
-            Discovers cross-lingual shared safety neurons (SS-Neurons) that bridge high- and
-            non-high-resource languages; suppressing or reinforcing them causes concurrent safety
-            changes across languages, and fine-tuning only this tiny subset outperforms
-            state-of-the-art methods on non-high-resource language safety.
+            We find that LLMs contain a set of cross-lingual shared safety neurons (SS-Neurons), a remarkably small yet critical neuronal subset that jointly regulates safety behavior across languages. Our cross-lingual analyses identify SS-Neurons as the subset of monolingual safety neurons shared between HR and NHR languages, serving as a bridge to transfer safety capabilities from HR to NHR domains. Fine-tuning this tiny neuronal subset outperforms state-of-the-art methods, significantly enhancing NHR safety while maintaining the model’s general capabilities.
           </p>
         </div>
         <div class="pub-links">
@@ -89,11 +85,9 @@
           <p class="pub-venue">
             <span class="tag">ICASSP 2026</span><span class="tag alt">First Author</span><span class="note">Accepted · Jan 16, 2026</span>
           </p>
+          
           <p style="font-size:0.88rem; color:var(--text-soft); margin-top:6px;">
-            JCDM exploits multi-view priors: an appearance prior module infers a holistic identity
-            preserving prior from incomplete references, and a joint conditional injection mechanism
-            fuses multi-view cues into the denoising backbone, supporting a variable number of
-            reference views with state-of-the-art fidelity and cross-view consistency.
+            We present JCDM, a jointly conditioned diffusion framework that exploits multi-view priors. The appearance prior module (APM) infers a holistic identity preserving prior from incomplete references, and the joint conditional injection (JCI) mechanism fuses multi-view cues and injects shared conditioning into the denoising backbone to align identity, color, and texture across poses. JCDM supports a variable number of reference views and integrates with standard diffusion backbones with minimal, targeted architectural modifications. Experiments demonstrate state of the art fidelity and cross-view consistency.
           </p>
         </div>
         <div class="pub-links">
@@ -109,11 +103,9 @@
           <p class="pub-venue">
             <span class="tag">arXiv Preprint</span><span class="note">2603.29602 · cs.GR · Feb 2026</span>
           </p>
+          
           <p style="font-size:0.88rem; color:var(--text-soft); margin-top:6px;">
-            A plan–execute–reflect closed-loop agent for multi-turn image editing: constraint-aware
-            planning decomposes complex instructions into executable sub-tasks, a tool-chain
-            orchestration module adaptively schedules heterogeneous operation models, and a
-            multi-expert reflection mechanism triggers fine-grained self-correction.
+            We propose IMAGAgent, a multi-turn image editing agent framework based on a plan–execute–reflect closed-loop mechanism that achieves deep synergy among instruction parsing, tool scheduling, and adaptive correction within a unified pipeline. A constraint-aware planning module decomposes complex instructions into executable sub-tasks, the tool-chain orchestration module adaptively schedules heterogeneous operation models for image retrieval, segmentation, detection, and editing, and a multi-expert collaborative reflection mechanism triggers fine-grained self-correction. On MTEditBench and the MagicBrush dataset, IMAGAgent significantly outperforms existing methods in instruction consistency, editing precision, and overall quality.
           </p>
         </div>
         <div class="pub-links">
